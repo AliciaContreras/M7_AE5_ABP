@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Entornos virtuales
+venv/
+env/
+.env
+
+# Base de datos (si usaras SQLite localmente)
+db.sqlite3
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs
+*.log
